@@ -31,3 +31,19 @@
 **Mozes koristiti Git za vracanje na stariju verziju datoteke pomocu "Git log" i "Git checkout" naredbi, ili koristeci opciju "Undo" u editoru za povratak na prethodnu verziju.**
 # Na koji nacin mozes provjeriti status projekta i koje datoteke su izmijenjene?
 **Status projekta mozes provjeriti u Source Control panelu, gdje ces vidjeti koje su datoteke izmijenjene (oznacene su sa simbolom promjene). Takodjer, koristi "git status" u terminalu za detaljan prikaz promjena.**
+# Assets
+**Glavni direktorij za sav sadržaj igre. Sve što je dio igre i verzionira se nalazi ovdje.**
+# Library
+**Sadrži privremene i cache podatke koje Unity koristi za brži rad. Uvijek se ponovno generira kada se projekt otvori u Unityju**
+# Logs
+**Sadrži log datoteke vezane uz rad Unity Editora. Koristi se za debugiranje i praćenje grešaka.**
+# Packages
+**Sadrži informacije o Unity paketima (Package Manager). Definira koje pakete projekt koristi (npr. Input System, URP)**
+# ProjectSettings
+**Sadrži globalne postavke projekta. Npr: build, input i grafičke postavke.**
+# UserSettings
+**Postavke specifične za korisnika i lokalno računalo. Npr. layout prozora u Unity Editoru.**
+# .vscode
+**Konfiguracija za Visual Studio Code. Sadrži postavke editora (launch, settings, extensions)**
+# .gitignore
+**Služi za definiranje datoteka i direktorija koje Git treba ignorirati. Ignorira datoteke: library, usersettings, build, .DS_Store, .log, .temp**
